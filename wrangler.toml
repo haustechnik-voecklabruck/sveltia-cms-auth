@@ -1,6 +1,9 @@
 name = "sveltia-cms-auth"
 main = "src/index.js"
 compatibility_date = "2023-03-24"
+# Fest auf Konto „Haustechnik Vöcklabruck“ (Cloudflare-Umzug 12/2026): ein Build mit falschem Token
+# schlägt fehl, statt in einem anderen Konto zu landen.
+account_id = "2714bbd3a795ed925970781c6237c31c"
 
 # ALLOWED_DOMAINS gehört hierher, nicht ins Dashboard: wrangler deploy (Workers Builds)
 # entfernt Klartext-Variablen, die nur im Dashboard stehen. Am 12.10.2026 fiel so die
